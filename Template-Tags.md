@@ -8,7 +8,11 @@ This page should give you an overview of the available template tags and their u
 
 Usually there are two "forms" of any template tag. A `the_rpr_template_tag()` and a `get_the_rpr_template_tag()`. `the_rpr_template_tag()` will echo the rendered code, `get_the_rpr_template_tag()` will return it as a string.
 
+# Navigation template tags
+- the_alphabet_nav_bar()
+
 # Taxonomy related templated tags
+- the_rpr_taxonomy_headline()
 - the_rpr_taxonomy_list()
 - the_rpr_taxonomy_terms()
 
@@ -27,7 +31,9 @@ Usually there are two "forms" of any template tag. A `the_rpr_template_tag()` an
 
 # Meta data template tags
 - the_rpr_recipe_servings()
+- the_rpr_recipe_nutrition_headline()
 - the_rpr_recipe_nutrition()
+- the_rpr_recipe_times_headline()
 - the_rpr_recipe_times()
 
 # Other template tags
